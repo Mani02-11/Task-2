@@ -20,6 +20,3 @@ This project demonstrates the use of Object-Oriented Programming (OOP), Java Col
 - Menu-Driven Console Interface
 
 ---
-
-
-## Project Structure
