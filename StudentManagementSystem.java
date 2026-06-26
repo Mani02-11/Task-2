@@ -56,7 +56,6 @@ public class StudentManagementSystem {
         System.out.print("Enter ID: ");
         int id = sc.nextInt();
         sc.nextLine();
-
         for (Student s : students) {
             if (s.getId() == id) {
                 System.out.println("Student ID already exists.");
@@ -75,14 +74,13 @@ public class StudentManagementSystem {
         FileHandler.saveStudents(students);
         System.out.println("Student Added Successfully.");
     }
-
+    
     // View Students
     static void viewStudents() {
         if (students.isEmpty()) {
             System.out.println("No Student Records Found.");
             return;
         }
-
         for (Student s : students) {
             s.display();
         }
@@ -92,7 +90,6 @@ public class StudentManagementSystem {
     static void searchStudent() {
         System.out.print("Enter Student ID: ");
         int id = sc.nextInt();
-
         for (Student s : students) {
 
             if (s.getId() == id) {
@@ -108,9 +105,7 @@ public class StudentManagementSystem {
         System.out.print("Enter Student ID: ");
         int id = sc.nextInt();
         sc.nextLine();
-
         for (Student s : students) {
-
             if (s.getId() == id) {
                 System.out.print("Enter New Name: ");
                 s.setName(sc.nextLine());
@@ -131,16 +126,13 @@ public class StudentManagementSystem {
     static void deleteStudent() {
         System.out.print("Enter Student ID: ");
         int id = sc.nextInt();
-
         Student removeStudent = null;
-
         for (Student s : students) {
             if (s.getId() == id) {
                 removeStudent = s;
                 break;
             }
         }
-
         if (removeStudent != null) {
             students.remove(removeStudent);
             FileHandler.saveStudents(students);
