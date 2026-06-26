@@ -43,11 +43,6 @@ public class Student {
         this.course = course;
     }
 
-    // Convert object to file format
-    @Override
-    public String toString() {
-        return id + "," + name + "," + age + "," + course;
-    }
 
     // Display format
     public void display() {
